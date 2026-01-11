@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridely</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/cairo-metro.css">
+</head>
+
+<body>
+    <header>
+        <a href = "index.html" class = "logo">Ridely</a>
+        <input type="checkbox" id="toggle-menu">
+        <label for="toggle-menu" id = "hamburger-label">&#9776;</label>
+        <nav>
+            <a href="contact.html" class = "navigation-links">Contact</a>
+            <a href="about.html" class = "navigation-links">About</a>
+            <a href="#" class = "navigation-links">Sign Up/Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Cairo Metro</h2>
+        <div class="cost-section">
+            <h3>Fare Information (2025 - Distance-Based)</h3>
+            <p><strong>1-9 stations:</strong> EGP 8</p>
+            <p><strong>10-16 stations:</strong> EGP 10</p>
+            <p><strong>17-23 stations:</strong> EGP 15</p>
+            <p><strong>More than 23 stations:</strong> EGP 20</p>
+        </div>
+        
+        <section class = "destination">
+            <h3>Find Your Route</h3>
+            <div class="location-section">
+                <button class="btn-location" id="use-location-btn">
+                    <i class="fa-solid fa-location-crosshairs"></i> Use My Location
+                </button>
+                <p class="location-status" id="location-status"></p>
+            </div>
+            <div class = "from-selector">
+                <label>From Station: </label>
+                <select name = "from" id = "ride-from">
+                    <option value="">Select origin station</option>
+                    <optgroup label="Line 1 (Helwan - El Marg)">
+                        <option value="helwan">Helwan</option>
+                        <option value="ainHelwan">Ain Helwan</option>
+                        <option value="helwanUniversity">Helwan University</option>
+                        <option value="wadiHof">Wadi Hof</option>
+                        <option value="hadayekHelwan">Hadayek Helwan</option>
+                        <option value="elMaasara">El-Maasara</option>
+                        <option value="toraElBalad">Tora El-Balad</option>
+                        <option value="kozzika">Kozzika</option>
+                        <option value="toraElAsmant">Tora El-Asmant</option>
+                        <option value="sakanatElMaadi">Sakanat El-Maadi</option>
+                        <option value="maadi">Maadi</option>
+                        <option value="hadayekElMaadi">Hadayek El-Maadi</option>
+                        <option value="darElSalam">Dar El-Salam</option>
+                        <option value="elZahraa">El-Zahraa</option>
+                        <option value="marGirgis">Mar Girgis</option>
+                        <option value="elMalekElSaleh">El-Malek El-Saleh</option>
+                        <option value="alSayyedaZeinab">Al-Sayyeda Zeinab</option>
+                        <option value="saadZaghloul">Saad Zaghloul</option>
+                        <option value="sadat">Sadat</option>
+                        <option value="gamalAbdelNasser">Gamal Abdel Nasser</option>
+                        <option value="urabi">Urabi</option>
+                        <option value="shohadaa">Shohadaa</option>
+                        <option value="ghamra">Ghamra</option>
+                        <option value="elDemerdash">El-Demerdash</option>
+                        <option value="manshietElSadr">Manshiet El-Sadr</option>
+                        <option value="kobriElQobba">Kobri El-Qobba</option>
+                        <option value="hamamatElQobba">Hamamat El-Qobba</option>
+                        <option value="sarayElQobba">Saray El-Qobba</option>
+                        <option value="hadayeqElZaitoun">Hadayeq El-Zaitoun</option>
+                        <option value="helmietElZaitoun">Helmiet El-Zaitoun</option>
+                        <option value="elMarg">El-Marg</option>
+                    </optgroup>
+                    <optgroup label="Line 2 (Shubra El Kheima - El Mounib)">
+                        <option value="shubraElKheima">Shubra El Kheima</option>
+                        <option value="kolleyetElZeraa">Kolleyet El-Zeraa</option>
+                        <option value="mezallat">Mezallat</option>
+                        <option value="khalafawy">Khalafawy</option>
+                        <option value="stTeresa">St. Teresa</option>
+                        <option value="rodElFarag">Rod El-Farag</option>
+                        <option value="massara">Massara</option>
+                        <option value="alShohadaa">Al-Shohadaa</option>
+                        <option value="attaba">Attaba</option>
+                        <option value="mohamedNaguib">Mohamed Naguib</option>
+                        <option value="opera">Opera</option>
+                        <option value="dokki">Dokki</option>
+                        <option value="bohooth">Bohooth</option>
+                        <option value="cairoUniversity">Cairo University</option>
+                        <option value="faisal">Faisal</option>
+                        <option value="giza">Giza</option>
+                        <option value="omElMasryeen">Om El-Masryeen</option>
+                        <option value="sakiatMekki">Sakiat Mekki</option>
+                        <option value="elMounib">El-Mounib</option>
+                    </optgroup>
+                    <optgroup label="Line 3 (Attaba - Adly Mansour)">
+                        <option value="attaba3">Attaba</option>
+                        <option value="nasser">Nasser</option>
+                        <option value="abbassia">Abbassia</option>
+                        <option value="fairZone">Fair Zone</option>
+                        <option value="stadium">Stadium</option>
+                        <option value="kolleyetElBanat">Kolleyet El-Banat</option>
+                        <option value="alAhram">Al-Ahram</option>
+                        <option value="haroun">Haroun</option>
+                        <option value="alNozha">Al-Nozha</option>
+                        <option value="nemraSitta">Nemra Sitta</option>
+                        <option value="nemraKhamsa">Nemra Khamsa</option>
+                        <option value="nemraArbaa">Nemra Arbaa</option>
+                        <option value="nemraTalaata">Nemra Talaata</option>
+                        <option value="nemraEtneen">Nemra Etneen</option>
+                        <option value="nemraWahed">Nemra Wahed</option>
+                        <option value="adlyMansour">Adly Mansour</option>
+                    </optgroup>
+                </select>
+            </div>
+            
+            <div class = "to-selector">
+                <label>To Station: </label>
+                <select name="to" id="ride-to">
+                    <option value="">Select destination station</option>
+                    <optgroup label="Line 1 (Helwan - El Marg)">
+                        <option value="helwan">Helwan</option>
+                        <option value="ainHelwan">Ain Helwan</option>
+                        <option value="helwanUniversity">Helwan University</option>
+                        <option value="wadiHof">Wadi Hof</option>
+                        <option value="hadayekHelwan">Hadayek Helwan</option>
+                        <option value="elMaasara">El-Maasara</option>
+                        <option value="toraElBalad">Tora El-Balad</option>
+                        <option value="kozzika">Kozzika</option>
+                        <option value="toraElAsmant">Tora El-Asmant</option>
+                        <option value="sakanatElMaadi">Sakanat El-Maadi</option>
+                        <option value="maadi">Maadi</option>
+                        <option value="hadayekElMaadi">Hadayek El-Maadi</option>
+                        <option value="darElSalam">Dar El-Salam</option>
+                        <option value="elZahraa">El-Zahraa</option>
+                        <option value="marGirgis">Mar Girgis</option>
+                        <option value="elMalekElSaleh">El-Malek El-Saleh</option>
+                        <option value="alSayyedaZeinab">Al-Sayyeda Zeinab</option>
+                        <option value="saadZaghloul">Saad Zaghloul</option>
+                        <option value="sadat">Sadat</option>
+                        <option value="gamalAbdelNasser">Gamal Abdel Nasser</option>
+                        <option value="urabi">Urabi</option>
+                        <option value="shohadaa">Shohadaa</option>
+                        <option value="ghamra">Ghamra</option>
+                        <option value="elDemerdash">El-Demerdash</option>
+                        <option value="manshietElSadr">Manshiet El-Sadr</option>
+                        <option value="kobriElQobba">Kobri El-Qobba</option>
+                        <option value="hamamatElQobba">Hamamat El-Qobba</option>
+                        <option value="sarayElQobba">Saray El-Qobba</option>
+                        <option value="hadayeqElZaitoun">Hadayeq El-Zaitoun</option>
+                        <option value="helmietElZaitoun">Helmiet El-Zaitoun</option>
+                        <option value="elMarg">El-Marg</option>
+                    </optgroup>
+                    <optgroup label="Line 2 (Shubra El Kheima - El Mounib)">
+                        <option value="shubraElKheima">Shubra El Kheima</option>
+                        <option value="kolleyetElZeraa">Kolleyet El-Zeraa</option>
+                        <option value="mezallat">Mezallat</option>
+                        <option value="khalafawy">Khalafawy</option>
+                        <option value="stTeresa">St. Teresa</option>
+                        <option value="rodElFarag">Rod El-Farag</option>
+                        <option value="massara">Massara</option>
+                        <option value="alShohadaa">Al-Shohadaa</option>
+                        <option value="attaba">Attaba</option>
+                        <option value="mohamedNaguib">Mohamed Naguib</option>
+                        <option value="opera">Opera</option>
+                        <option value="dokki">Dokki</option>
+                        <option value="bohooth">Bohooth</option>
+                        <option value="cairoUniversity">Cairo University</option>
+                        <option value="faisal">Faisal</option>
+                        <option value="giza">Giza</option>
+                        <option value="omElMasryeen">Om El-Masryeen</option>
+                        <option value="sakiatMekki">Sakiat Mekki</option>
+                        <option value="elMounib">El-Mounib</option>
+                    </optgroup>
+                    <optgroup label="Line 3 (Attaba - Adly Mansour)">
+                        <option value="attaba3">Attaba</option>
+                        <option value="nasser">Nasser</option>
+                        <option value="abbassia">Abbassia</option>
+                        <option value="fairZone">Fair Zone</option>
+                        <option value="stadium">Stadium</option>
+                        <option value="kolleyetElBanat">Kolleyet El-Banat</option>
+                        <option value="alAhram">Al-Ahram</option>
+                        <option value="haroun">Haroun</option>
+                        <option value="alNozha">Al-Nozha</option>
+                        <option value="nemraSitta">Nemra Sitta</option>
+                        <option value="nemraKhamsa">Nemra Khamsa</option>
+                        <option value="nemraArbaa">Nemra Arbaa</option>
+                        <option value="nemraTalaata">Nemra Talaata</option>
+                        <option value="nemraEtneen">Nemra Etneen</option>
+                        <option value="nemraWahed">Nemra Wahed</option>
+                        <option value="adlyMansour">Adly Mansour</option>
+                    </optgroup>
+                </select>
+            </div>
+            <button class = "btn">Find Route</button>
+            <p class = "result"></p>
+        </section>
+
+        <section class = "cards">
+            <a class = "card" href = "alexandria-tram.html">
+                <div class="icon">
+                    <img class="img-icon" src = "assets/images/tram.png" alt = "Tram Icon" title = "Tram">
+                </div>
+                <div class="info">
+                    <h3>Alexandria Tram</h3>
+                    <p class="cost-info">EGP 2.00 - 5.00</p>
+                </div>
+            </a>
+            <a class = "card" href = "alexandria-buses.html">
+                <div class="icon">
+                    <i class="fa-solid fa-bus" style="font-size: 3rem; color: #333;"></i>
+                </div>
+                <div class="info">
+                    <h3>Alexandria Buses</h3>
+                    <p class="cost-info">EGP 0.50 - 1.50</p>
+                </div>
+            </a>
+            <a class = "card" href = "cairo-buses.html">
+                <div class="icon">
+                    <i class="fa-solid fa-bus" style="font-size: 3rem; color: #333;"></i>
+                </div>
+                <div class="info">
+                    <h3>Cairo Buses</h3>
+                    <p class="cost-info">EGP 10 - 20</p>
+                </div>
+            </a>
+        </section>
+    </main>
+    
+    <footer class = "footer">
+        <p class="footer-title">Copyrights @<span>Amr Hassan</span></p>
+        <div class="icons-container">
+            <a href="https://www.linkedin.com/in/amr-hassan-5b96132ba/" class="social-icons" aria-label="LinkedIn Profile" title = "LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.facebook.com"  class="social-icons" target = "_blank" aria-label = "Facebook Page" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/channel/UCEdoI8g2kJw02Bre-BC1UKw" target="_blank" class="social-icons" aria-label ="YouTube Channel" title = "YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.instagram.com" target="_blank" class="social-icons" aria-label = "Instagram Profile" title = "Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/amr-hassan01" target="_blank" class="social-icons" aria-label = "GitHub Profile" title = "GitHub"><i class="fa-brands fa-square-github"></i></a>
+        </div>
+    </footer>
+    <script src = "assets/js/cairo-metro.js"></script>
+</body> 
+</html>

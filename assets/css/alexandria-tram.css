@@ -1,0 +1,196 @@
+/*Alexandria Tram Map Page Styling*/
+@import "style.css";
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 90px;
+    margin-bottom: 20px;
+}
+
+#alex-tram-map{
+    margin-left: 150px;
+}
+
+.toggle-btn:hover{
+    background-color: #ddd;
+}
+
+main .destination{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+main .destination label{
+    font-weight: 500;
+    font-size: 1.5rem;
+}
+
+main .destination .from-selector{
+    display: flex;
+    gap: 10px;
+}
+
+main .destination .from-selector select{
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+main .destination .to-selector{
+    display: flex;
+    gap: 43px;
+}
+
+main .destination .to-selector select{
+    border-radius:5px;
+    border: 1px solid #ddd;
+}
+
+.after-result{
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 20px;
+    text-align: left;
+    max-width: 600px;
+    margin: 20px auto;
+    background-color: #f9f9f9;
+}
+
+.route-info h3 {
+    color: #3a6cf4;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.route-info p {
+    margin: 8px 0;
+    line-height: 1.6;
+}
+
+.station-list {
+    list-style: none;
+    padding-left: 20px;
+    margin: 10px 0;
+}
+
+.station-list li {
+    padding: 5px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.station-list li:before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    color: #3a6cf4;
+    font-weight: bold;
+}
+
+.fare-info {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 2px solid #ddd;
+}
+
+.fare-info h4 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.directions-link {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.maps-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #3a6cf4;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.maps-btn:hover {
+    background-color: #2a5cd4;
+}
+
+.location-section {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.btn-location {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-location:hover {
+    background-color: #218838;
+}
+
+.btn-location:disabled {
+    background-color: #6c757d;
+    cursor: not-allowed;
+}
+
+.location-status {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+.location-status a {
+    color: #3a6cf4;
+    text-decoration: underline;
+}
+
+.cost-section {
+    background-color: #f5f5f5;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    max-width: 500px;
+}
+
+.cost-section h3 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.cost-section p {
+    margin: 8px 0;
+    font-size: 1rem;
+}
+
+.cost-info {
+    color: #666;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+
+@media (max-width: 768px){
+    main #alex-tram-map{
+        width: 290px;
+        margin-left: 100px;
+    }
+}

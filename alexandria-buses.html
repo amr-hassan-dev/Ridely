@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridely - Alexandria Buses</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/alexandria-buses.css">
+</head>
+
+<body>
+    <header>
+        <a href = "index.html" class = "logo">Ridely</a>
+        <input type="checkbox" id="toggle-menu">
+        <label for="toggle-menu" id = "hamburger-label">&#9776;</label>
+        <nav>
+            <a href="contact.html" class = "navigation-links">Contact</a>
+            <a href="about.html" class = "navigation-links">About</a>
+            <a href="#" class = "navigation-links">Sign Up/Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Alexandria Buses</h2>
+        <div class="cost-section">
+            <h3>Fare Information (2025)</h3>
+            <p><strong>Standard Bus:</strong> EGP 0.50 - 1.50</p>
+            <p class="note">*Fares vary based on route and distance</p>
+        </div>
+
+        <section class="route-finder">
+            <h3>Find Your Route</h3>
+            <div class="location-section">
+                <button class="btn-location" id="use-location-btn">
+                    <i class="fa-solid fa-location-crosshairs"></i> Use My Location
+                </button>
+                <p class="location-status" id="location-status"></p>
+            </div>
+            <div class="destination-selector">
+                <label for="destination-select">Where do you want to go?</label>
+                <select id="destination-select" class="destination-select">
+                    <option value="">Select a destination</option>
+                    <option value="corniche">Corniche (Beach Area)</option>
+                    <option value="ramlStation">Raml Station (Downtown)</option>
+                    <option value="sidiGaber">Sidi Gaber</option>
+                    <option value="montazah">Montazah Palace</option>
+                    <option value="qaitbay">Qaitbay Citadel</option>
+                    <option value="library">Bibliotheca Alexandrina</option>
+                    <option value="airport">Alexandria Airport</option>
+                </select>
+                <button class="btn" id="find-route-btn">Find Route</button>
+                <div class="route-result" id="route-result"></div>
+            </div>
+        </section>
+
+        <section class="routes-section">
+            <h3>Major Bus Routes</h3>
+            <div class="routes-grid">
+                <div class="route-card">
+                    <h4>Corniche Route</h4>
+                    <p>Runs along the Mediterranean coast from Montazah to Qaitbay Citadel</p>
+                    <p class="route-fare">Fare: EGP 1.00 - 1.50</p>
+                </div>
+                <div class="route-card">
+                    <h4>City Center Routes</h4>
+                    <p>Connects major areas including Raml Station, Sidi Gaber, and downtown</p>
+                    <p class="route-fare">Fare: EGP 0.50 - 1.00</p>
+                </div>
+                <div class="route-card">
+                    <h4>Suburban Routes</h4>
+                    <p>Connects Alexandria with surrounding areas and neighborhoods</p>
+                    <p class="route-fare">Fare: EGP 1.00 - 1.50</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="tips-section">
+            <h3>Tips for Riding Buses in Alexandria</h3>
+            <ul>
+                <li>Have exact change ready (EGP 0.50, 1.00, or 1.50 coins)</li>
+                <li>Buses can be crowded during peak hours (7-9 AM, 5-7 PM)</li>
+                <li>Most bus stops are marked, but you can also flag down buses</li>
+                <li>Ask locals or the driver for help with routes if needed</li>
+                <li>Keep your belongings secure in crowded buses</li>
+            </ul>
+        </section>
+
+        <section class = "cards">
+            <a class = "card" href = "alexandria-tram.html">
+                <div class="icon">
+                    <img class="img-icon" src = "assets/images/tram.png" alt = "Tram Icon" title = "Tram">
+                </div>
+                <div class="info">
+                    <h3>Alexandria Tram</h3>
+                    <p class="cost-info">EGP 2.00 - 5.00</p>
+                </div>
+            </a>
+            <a class = "card" href = "cairo-metro.html">
+                <div class="icon">
+                    <img class="img-icon" src = "assets/images/metro.png" alt = "Metro Icon" title = "Metro">
+                </div>
+                <div class="info">
+                    <h3>Cairo Metro</h3>
+                    <p class="cost-info">EGP 8 - 20</p>
+                </div>
+            </a>
+            <a class = "card" href = "cairo-buses.html">
+                <div class="icon">
+                    <i class="fa-solid fa-bus" style="font-size: 3rem; color: #333;"></i>
+                </div>
+                <div class="info">
+                    <h3>Cairo Buses</h3>
+                    <p class="cost-info">EGP 10 - 20</p>
+                </div>
+            </a>
+        </section>
+    </main>
+    
+    <footer class = "footer">
+        <p class="footer-title">Copyrights @<span>Amr Hassan</span></p>
+        <div class="icons-container">
+            <a href="https://www.linkedin.com/in/amr-hassan-5b96132ba/" class="social-icons" aria-label="LinkedIn Profile" title = "LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.facebook.com"  class="social-icons" target = "_blank" aria-label = "Facebook Page" title="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.youtube.com/channel/UCEdoI8g2kJw02Bre-BC1UKw" target="_blank" class="social-icons" aria-label ="YouTube Channel" title = "YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://www.instagram.com" target="_blank" class="social-icons" aria-label = "Instagram Profile" title = "Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://github.com/amr-hassan01" target="_blank" class="social-icons" aria-label = "GitHub Profile" title = "GitHub"><i class="fa-brands fa-square-github"></i></a>
+        </div>
+    </footer>
+
+    <script src = "assets/js/alexandria-buses.js"></script>
+</body>
+</html>
+
